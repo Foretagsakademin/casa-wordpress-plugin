@@ -185,10 +185,6 @@ class Casa_courses_Admin
         }
 
         wp_enqueue_script( $this->plugin_name, plugin_dir_url( __FILE__ ) . 'js/casa-courses-admin.js', array ( 'jquery' ), $this->version, false );
-        wp_enqueue_script( 'jquery-validation', plugin_dir_url( __FILE__ ) . 'js/jquery-validate-min.js', array (
-            'jquery',
-            $this->plugin_name
-        ), $this->version, false );
         wp_enqueue_script( 'wp-color-picker' );
         wp_localize_script( $this->plugin_name, 'casa_courses_config', [
             'restUrl'    => get_rest_url() . 'casa-courses/v1/',
