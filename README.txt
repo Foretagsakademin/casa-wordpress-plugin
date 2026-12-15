@@ -5,7 +5,7 @@ Tags: courses, administration, booking, participants, events
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.6
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -54,6 +54,11 @@ The plugin is dependent on you having an account and subscription to the [Casa a
 
 == Changelog ==
 
+= 1.1.0 =
+* The booking form now shows all error messages from Casa, for example when an event has already started
+* Show a clear message when an event can no longer be booked
+* Updated Swedish translation
+
 = 1.0.6 =
 * Verified compatibility with WordPress 7.2
 * Security: escape server-provided values in the booking form and admin sync messages
@@ -86,6 +91,9 @@ The plugin is dependent on you having an account and subscription to the [Casa a
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+* Clearer error messages in the booking form. Recommended for all users.
 
 = 1.0.6 =
 * Security fix for the booking form and admin sync messages. Recommended for all users.
