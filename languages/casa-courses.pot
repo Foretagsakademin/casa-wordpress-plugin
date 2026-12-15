@@ -140,6 +140,10 @@ msgstr ""
 msgid "Successfully booked participants"
 msgstr ""
 
+#: includes/class-casa_courses-init.php:252
+msgid "The event can no longer be booked"
+msgstr ""
+
 #: includes/class-casa_courses-init.php:258
 msgid "There was an error with the form data."
 msgstr ""
