@@ -155,6 +155,10 @@ msgstr "Väntelista"
 msgid "Successfully booked participants"
 msgstr "Deltagarna bokades"
 
+#: includes/class-casa_courses-init.php:252
+msgid "The event can no longer be booked"
+msgstr "Det går inte längre att boka kurstillfället"
+
 #: includes/class-casa_courses-init.php:258
 msgid "There was an error with the form data."
 msgstr "Det blev ett fel med informationen i formuläret."

@@ -247,6 +247,11 @@ class Casa_Courses_Init
                         'participants' => $res->message,
                         'status'       => @$res->status,
                     ) );
+                } elseif ( (int) $res->status === 404 ) {
+                    wp_send_json_error( array (
+                        'message' => esc_attr__( 'The event can no longer be booked', 'casa-courses' ),
+                        'status'  => 404,
+                    ), 404 );
                 } else {
                     wp_send_json_error( array (
                         'message' => $res->message,

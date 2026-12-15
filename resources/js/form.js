@@ -430,6 +430,40 @@
         case "token":
           validate_token(message);
           break;
+        default:
+          show_general_message(message);
+      }
+    }
+
+    /**
+     * Find the first text in an error from the API: a text, a list or an object of errors
+     */
+    function first_text(message) {
+      if (message === null || typeof message !== "object") {
+        return message;
+      }
+
+      for (const value of Object.values(message)) {
+        const text = first_text(value);
+
+        if (text) {
+          return text;
+        }
+      }
+
+      return "";
+    }
+
+    /**
+     * Show an error that does not belong to a field in the form
+     */
+    function show_general_message(message) {
+      const text = first_text(message);
+
+      if (text) {
+        $(".alert-message").append(
+          `<p class="alert alert-danger">${escapeHtml(text)}</p>`
+        );
       }
     }
 
